@@ -1,0 +1,31 @@
+{
+  "name": "api",
+  "module": "src/main.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --hot src/main.ts",
+    "db": "drizzle-kit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@effect/schema": "^0.75.5",
+    "@effect/sql-drizzle": "^0.43.0",
+    "@effect/sql-pg": "^0.45.1",
+    "@electric-sql/pglite": "^0.3.7",
+    "@gqloom/core": "^0.10.1",
+    "@gqloom/drizzle": "^0.10.0",
+    "@gqloom/zod": "^0.10.0",
+    "drizzle-kit": "^0.31.4",
+    "drizzle-orm": "^0.44.4",
+    "effect": "^3.17.9",
+    "graphql": "^16.11.0",
+    "graphql-yoga": "^5.15.1",
+    "zod": "^4.1.1"
+  }
+}
